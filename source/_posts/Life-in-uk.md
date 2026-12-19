@@ -1,7 +1,7 @@
 ---
 title: 英国留学之旅（一）
 date: 2025-01-21 22:23:02
-tags: 
+tags: uk
 categories:
     - Journal
 ---
